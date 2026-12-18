@@ -1,0 +1,17 @@
+{
+  "name": "watch-atelier-agent",
+  "version": "1.0.0",
+  "description": "Trend-driven watch design agent",
+  "scripts": {
+    "design": "node designer.mjs",
+    "seed": "node seed.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "zod": "^4.6.7"
+  },
+  "type": "module"
+}

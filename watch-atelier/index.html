@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch Atelier — trend-driven watch designs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="brand-mark">◷</span>
+      <div>
+        <h1>Watch Atelier</h1>
+        <p>Watches designed by an agent from this season's fashion trends, built from parts sold online.</p>
+      </div>
+    </div>
+    <div class="controls">
+      <input type="search" id="search" placeholder="Search name, part, shop, tag…" aria-label="Search watches" />
+      <select id="sort" aria-label="Sort watches">
+        <option value="newest">Newest first</option>
+        <option value="build">Build quality</option>
+        <option value="watch">Watch quality</option>
+        <option value="luxury">Luxury</option>
+        <option value="overall">Overall score</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div class="tag-filter" id="tag-filter"></div>
+    <section class="gallery" id="gallery"></section>
+    <p class="empty hidden" id="empty">No watches yet. Run <code>node agent/designer.mjs</code> to design the first one.</p>
+  </main>
+
+  <div class="drawer-backdrop hidden" id="drawer-backdrop">
+    <article class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title"></article>
+  </div>
+
+  <script src="data/watches.js"></script>
+  <script src="watch-svg.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

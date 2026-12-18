@@ -11,6 +11,10 @@ A Letterboxd-style tracker for **movies, TV shows, and video games**, with live 
 - 📌 **Watchlist / Playlist** — save things for later; logging something as finished clears it off the list automatically.
 - 📔 **Diaries** — one per section plus a combined **Diary — everything**, filterable by type and minimum rating, sortable by date finished, rating, title, or release year.
 
+## Also in this repo
+
+- ◷ **[Watch Atelier](watch-atelier/)**: an AI agent that designs watches from current fashion trends using real shop parts, plus a gallery of its designs with ratings and reasoning.
+
 ## Setup
 
 The site works out of the box with a small built-in catalog. To unlock live data, add two free API keys under **⚙️ Settings**:
